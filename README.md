@@ -14,6 +14,11 @@ MRC-Timing is a systematic market timing tool designed for tactical allocation o
 
 The system is built for investors managing portfolios through tax-advantaged accounts (like French PEA) who want to make **1-3 strategic trades per month** rather than frequent trading.
 
+<img width="1243" height="754" alt="image" src="https://github.com/user-attachments/assets/a0ec6b9b-a7b8-42fa-924e-bbc8afd7c4c2" />
+
+<img width="1098" height="796" alt="image" src="https://github.com/user-attachments/assets/07e6aaf9-85bc-460a-87f5-a6325b4a2a4a" />
+
+
 ### Key Features
 
 - **Multi-Timeframe MRC Analysis**: Tracks price position within regression channels across 8 timeframes (20 to 1200 days)
